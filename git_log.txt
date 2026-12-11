@@ -1,0 +1,26 @@
+9fe93d2 | 2026-12-11 | Notebook: interpretation, limitation, recommendations and results summary
+ early_warning_system.ipynb | 265 +++++++++++++++++++++++++++++++++------------
+ 1 file changed, 195 insertions(+), 70 deletions(-)
+
+52693a5 | 2026-12-11 | Notebook: model evaluation, metrics, confusion matrices, cross-validation and model selection
+ early_warning_system.ipynb | 412 +++++++++++++++++++++++++++++++++++++++------
+ 1 file changed, 364 insertions(+), 48 deletions(-)
+
+7a52fab | 2026-12-11 | Notebook: stratified split and Decision Tree / Logistic Regression pipelines
+ early_warning_system.ipynb | 163 +++++++++++++++++++++++++++++++++++----------
+ 1 file changed, 127 insertions(+), 36 deletions(-)
+
+a3275e6 | 2026-12-11 | Notebook: data loading, inspection, missing values and feature selection
+ early_warning_system.ipynb | 411 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 411 insertions(+)
+
+2060839 | 2026-12-11 | Add synthetic dataset generator and student_performance.csv
+ data/student_performance.csv | 401 +++++++++++++++++++++++++++++++++++++++++++
+ src/generate_dataset.py      |  48 ++++++
+ 2 files changed, 449 insertions(+)
+
+ffe2e85 | 2026-12-11 | Initial project: README, requirements, .gitignore
+ .gitignore       |  3 +++
+ README.md        | 17 +++++++++++++++++
+ requirements.txt |  5 +++++
+ 3 files changed, 25 insertions(+)
