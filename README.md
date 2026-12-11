@@ -1,5 +1,5 @@
 # Early-Warning System for Student Academic Risk
-
+Repository: https://github.com/Saqibafridi2/student-risk-warning
 PFAI Final Minor Assignment (Fall 2026) - predicts whether a student is likely to pass or fail
 a course from academic and engagement data, using a Decision Tree and Logistic Regression.
 
